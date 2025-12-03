@@ -106,5 +106,5 @@ Includes ranked headings and refined paragraphs.
 
 ## 👨‍💻 Author
 
-Nayan Dhamane  
+Aniket Adhav
 Third Year B.E. Computer Engineering, SPPU (Batch 2026)
